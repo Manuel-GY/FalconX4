@@ -1,0 +1,6 @@
+*.xml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.exe binary
+*.dll binary
+*.dat.z binary
