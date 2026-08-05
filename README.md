@@ -37,8 +37,9 @@ Descarga oficial: https://www.zetakey.com/download.php  →  "Windows CE 7 armv6
 
 ### 1. Copiar ZKBrowser al equipo
 
-1. Conecta el Falcon X4 al PC (modo **ActiveSync / Mobile Device Center** o mediante
-   tarjeta SD).
+1. Conecta el Falcon X4 al PC con el cable USB. El equipo se detecta en modo
+   **USB Mass Storage** (aparece como una memoria USB con varias particiones;
+   la partición de datos es la que contiene la carpeta `FlashDisk`).
 2. Copia la carpeta `ZKBrowserWCE7_armv6` completa a la raíz de `\FlashDisk` (D:).
    La ruta final del ejecutable debe ser:
 
