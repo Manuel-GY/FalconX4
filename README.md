@@ -5,6 +5,7 @@ para que arranque automáticamente en el navegador **ZKBrowser** (Zetakey) mostr
 el **Sistema de Inspecciones**.
 
 - Página de inicio: `http://10.107.194.110/insp_pry/inspecciones_falcon/falcon.html`
+  (IP utilizada en ASRS; si se usara otra URL, se cambia manualmente en `env.xml`)
 - Navegador registrado en el Application Selector como **"Sistema de Inspecciones"**
 - Barra de tareas y menú Inicio **habilitados** (acceso a Configuración)
 - Se inicia solo al encender el equipo (Warm Boot / arranque en caliente)
